@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity"
+            minHeight="-Infinity" minWidth="-Infinity"
+            prefHeight="682.0" prefWidth="1420.0"
+            style="-fx-background-color: #F5F5DC;"
+            xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.rozrahunok_yakosti_povitra.StorageController">
+
+    <children>
+
+        <VBox layoutY="1.0" prefHeight="678.0" prefWidth="1420.0" VBox.vgrow="ALWAYS">
+            <children>
+
+                <MenuBar prefHeight="26.0" prefWidth="1420.0" VBox.vgrow="NEVER">
+                    <menus>
+
+                        <Menu text="Air Quality Analysis">
+                            <items>
+                                <MenuItem fx:id="btnAQI"
+                                          onAction="#handelBtnAQI"
+                                          text="Air Quality Analysis" />
+                            </items>
+                        </Menu>
+
+                        <Menu text="Chart">
+                            <items>
+                                <MenuItem fx:id="btnG1"
+                                          onAction="#handleBtnG1"
+                                          text="Chart" />
+                            </items>
+                        </Menu>
+
+                        <Menu text="Print">
+                            <items>
+                                <MenuItem fx:id="BtnDr"
+                                          text="Print" />
+                            </items>
+                        </Menu>
+
+                        <Menu text="About Program">
+                            <items>
+                                <MenuItem fx:id="btnPP1"
+                                          onAction="#handleBtnPP1"
+                                          text="About Program" />
+                            </items>
+                        </Menu>
+
+                        <Menu text="Exit">
+                            <items>
+                                <MenuItem fx:id="btnE"
+                                          onAction="#handleBtnE"
+                                          text="Exit" />
+                            </items>
+                        </Menu>
+
+                    </menus>
+                </MenuBar>
+
+                <AnchorPane prefHeight="71.0" prefWidth="1420.0"
+                            style="-fx-background-color: #1E5945;">
+
+                    <children>
+
+                        <TextField fx:id="searchTextField"
+                                   layoutX="743.0" layoutY="22.0"
+                                   prefHeight="25.0" prefWidth="139.0"
+                                   promptText="Search by city" />
+
+                        <Label layoutX="454.0" layoutY="15.0"
+                               text="Archive"
+                               textFill="WHITE">
+                            <font>
+                                <Font name="SansSerif Italic" size="34.0" />
+                            </font>
+                        </Label>
+
+                        <TextField fx:id="searchTextField2"
+                                   layoutX="894.0" layoutY="22.0"
+                                   prefHeight="25.0" prefWidth="139.0"
+                                   promptText="Search by region" />
+
+                        <TextField fx:id="searchTextField3"
+                                   layoutX="1045.0" layoutY="22.0"
+                                   prefHeight="25.0" prefWidth="139.0"
+                                   promptText="Search by time" />
+
+                    </children>
+                </AnchorPane>
+
+                <TableView fx:id="StrGrdA"
+                           prefHeight="400.0"
+                           prefWidth="1417.0">
+
+                    <columns>
+
+                        <TableColumn fx:id="averageAQIColumn"
+                                     prefWidth="187.00003051757812"
+                                     text="Average AQI" />
+
+                        <TableColumn fx:id="selectedRegionColumn"
+                                     prefWidth="178.0"
+                                     text="Region" />
+
+                        <TableColumn fx:id="selectedCityColumn"
+                                     prefWidth="152.0"
+                                     text="City" />
+
+                        <TableColumn fx:id="timestampColumn"
+                                     prefWidth="137.0"
+                                     text="Time" />
+
+                        <TableColumn fx:id="no2LevelColumn"
+                                     prefWidth="149.0"
+                                     text="NO2 Level" />
+
+                        <TableColumn fx:id="pm10LevelColumn"
+                                     prefWidth="156.0"
+                                     text="PM10 Level" />
+
+                        <TableColumn fx:id="o3LevelColumn"
+                                     prefWidth="157.0"
+                                     text="O3 Level" />
+
+                        <TableColumn fx:id="temperatureColumn"
+                                     prefWidth="151.0"
+                                     text="Temperature" />
+
+                        <TableColumn fx:id="humidityColumn"
+                                     prefWidth="151.0"
+                                     text="Humidity" />
+
+                    </columns>
+                </TableView>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>
