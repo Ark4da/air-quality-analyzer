@@ -67,16 +67,6 @@ AirQualityAnalyzerApplication.java
 
 ---
 
-## 📁 Project Structure
-
-Calculate/         - AQI calculation logic
-ComboBoxUpdate/    - Region-city logic
-ToPdf/             - PDF export
-Model/             - Data models
-Controller/        - JavaFX controllers
-
----
-
 Author
 
 Student project (2nd year university)
