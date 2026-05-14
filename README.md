@@ -52,11 +52,37 @@ The application allows users to:
 ### Chart
 <img width="602" height="432" alt="image" src="https://github.com/user-attachments/assets/6880cdf6-d68a-4023-a6c4-36c72ef90b42" />
 
-
 ---
 
 ## How to run
 
-1. Clone repository:
+Clone repository:
 ```bash
 git clone https://github.com/your-username/air-quality-analyzer.git
+```
+Open project in IntelliJ IDEA and run:
+```
+AirQualityAnalyzerApplication.java
+```
+
+---
+
+## 📁 Project Structure
+
+Calculate/         - AQI calculation logic
+ComboBoxUpdate/    - Region-city logic
+ToPdf/             - PDF export
+Model/             - Data models
+Controller/        - JavaFX controllers
+
+---
+
+Author
+
+Student project (2nd year university)
+Mykyta Kovalenko
+
+---
+
+
+
