@@ -58,7 +58,7 @@ The application allows users to:
 
 Clone repository:
 ```bash
-git clone https://github.com/your-username/air-quality-analyzer.git
+git clone https://github.com/Ark4da/air-quality-analyzer.git
 ```
 Open project in IntelliJ IDEA and run:
 ```
